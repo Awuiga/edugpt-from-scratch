@@ -1,0 +1,587 @@
+temperature,top_k,prompt_id,prompt,continuation,generated_tokens_including_eos,word_count,stop,total_word_trigrams,repeated_word_trigrams,repeated_word_trigram_fraction,coherence,grammar,topic
+0.3,10,machine_learning,Machine learning is a branch of," the first time.
+The two years of the same time, the same time, the most of the first time, the most important to the most important to the United States.
+The and the most common and the first time of the same time of the most important, the time.
+The the most of the most important to the most of the first time, the first time, the the same time, the that the first, the world, the most important to the most of the time, and the time, and the most important to the first time, the same time.
+The most important to the most important, the same time, the most important to the most common and the time of the same time.
+The most important to the most important to the first time, the United States, the United States of the same time, the most important to the the first time, the United States, and the a the first time, and the same.
+The the same time",200,168,limit,166,98,0.5903614457831325,0,0,0
+0.3,10,biology,Photosynthesis is the process by which plants,".
+The the other, the other hand, the the other, and the, the a new and the other, the most of the the first, and the the the the first, and the other, and the.
+The hippocate, the most people of the.
+The the first, the most of the the, and the, the, and the the the most of the the “the that the first, and the the “h, the most of the the, and the dip of the the the the the first time of the the same, the first, and the the same time.
+The the other, the the the the first of the the first of the the first, the the the first, the the the the the first and the first, and the the most of the most of the the the the the “the the the first is the the the the the the the the the the the the the “the the the the United States”",200,161,limit,159,97,0.610062893081761,0,0,0
+0.3,10,physics,Newton's second law of motion states that," the time.
+The people are not a few of the other, but it is the people.
+The most of the most important to the first, the most common of the first, and the same time.
+The first time of the most of the same time, the time.
+The new, the time, the most of the first.
+The, the first time of the the most important to the most important to the
+The
+The most of the most of the same time of the.
+The
+h, the
+mh, the
+they
+s of the
+m.
+The the
+in, the a new is the
+the the same time of the
+h, the
+s, the
+s, and the
+h, the the a, the
+s, the
+h, the the
+s of the the first.
+ is the the
+ with the
+h, the
+s, the
+s, the
+,",200,140,limit,138,48,0.34782608695652173,0,0,0
+0.3,10,mathematics,"To add fractions with different denominators,"," and the other.
+The most common of the same time to the same time, the a new and the other hand, the other.
+The first to the most of the first, and the other people and the.
+The most of the of the same time, the a.
+The people are the time, and the the people of the, the people who have to the most of the the same time, and the same time.
+The.
+The most of the same time, the most of the people who have the the first to the time.
+The the first, the time, the most important, the the other, and the first time, and the same time of the United States, and the same as the people who is the people to the most important to the United States.
+The most important to the same time, the same, the first to the first, the the same time, the first, and the most of the most of the same time",200,165,limit,163,64,0.39263803680981596,0,0,0
+0.3,40,machine_learning,Machine learning is a branch of," the use of the first, and the same time of the other.
+The first-CPCPDMPD, the SE, the first-h.
+The TOD, the W.
+The A.
+The RF.
+The CA, the TB. The MP. The C.
+The SCE, the AR, and the SR, the SC.
+The M.
+The R.
+The TO, and the SLLLLL.
+The M.
+The A.
+The M.
+The S.
+The MMMI,
+The TOWT,
+P, and the
+The S.
+The
+C,
+The C.
+The B.
+The W.
+The T.
+The SC,
+L, and the
+C.
+A
+LL,
+S.
+R.
+L.
+",200,92,limit,90,7,0.07777777777777778,0,0,0
+0.3,40,biology,Photosynthesis is the process by which plants,".
+The the other, the other hand, the the other, and the, the a new and the other, the most of the the first, and the the the the first, and the other, and the.
+The hippocate, the most people of the.
+The the first, the most of the the, and the, the, and the the the most of the the “the that the first, and the the “h, the most of the the, and the. The the the the the the the first time of the the same, the first, and the the same time, the time, and the a lens, and the the same time of the a few of the the the first.
+The new, the first and the the the a, the new, and the, the the same, and the it is the first to the the the the the the the the the that the the the a new.
+The United States is",200,157,limit,155,76,0.49032258064516127,0,0,0
+0.3,40,physics,Newton's second law of motion states that," the use of the first, and the same time, the other, and the first-real and the other words of the United States, and the first, the same time of the “The other people of the first time to the same time of the same time, and the same time of the first time, and the world, and the same time, and the first time and the the that the same of the stam.
+The first time of the same time, the same time, the. The first time, the the the first time, the the same time the first, and the most of the.
+The Sats, the most people have been the most of the first of the first time.
+The first, the first, the the first and the first, the the the new, and the time of the same time of the other, the first.
+In the the the same time of the first, the
+The first time of the United States,",200,163,limit,161,75,0.4658385093167702,0,0,0
+0.3,40,mathematics,"To add fractions with different denominators,"," and the other.
+The, the other, the the other, and the, the other, and the other hand, the other.
+The the other, the first, the first and the other, and the.
+The ham is the most of the other of the.
+The the first of the most of the the of the of the or the a few of the most of the the same time, the first, and the
+The the
+they of the
+- B.
+The first, the
+The the
+The the
+s of the
+s of the
+m, the. The
+The the
+s of the
+s of the most of the
+mod, the the
+c. The
+d.
+fols of the a
+s, the
+m, the
+(s)
+c, the
+m.
+c.
+s, the the first, the
+th century, the
+h, and",200,132,limit,130,47,0.36153846153846153,0,0,0
+0.3,100,machine_learning,Machine learning is a branch of," the use of the first, and the same time of the other.
+The first-CPCPDMPD, the SE, the first-h.
+The TOD, the W.
+The A.
+The RF.
+The CA, the TB. The MP. The C.
+The SCE, the AR, and the SR, the SC.
+The M.
+The R.
+The TO, and the SLLLLL.
+The M.
+The A.
+The M.
+The S.
+The MMMI,
+The TOWT,
+P, and the
+The S.
+The
+C,
+The C.
+The B.
+The W.
+The T.
+The SC,
+L, and the
+C.
+A
+LL,
+S.
+R.
+L.
+",200,92,limit,90,7,0.07777777777777778,0,0,0
+0.3,100,biology,Photosynthesis is the process by which plants,".
+The the other, the other hand, the the other, and the, the a new and the Hemor of the first, and the P.
+The the first, and the the first time of the first to the, the of the, the people of the.
+The the first, the first, the the, and the, the, and the the the the the the the the the that the first, and the the “the the the the other of the permit of the the clockette, the first time, and the Pu, and the the “The cord.
+The the other, the the the the first of the same time of the a few of the the the as the the the the the the Rh, and the a, the new, and the all the the the the the that the, the first of the the
+The the the the
+The first, the
+The the the. The other the
+",200,153,limit,151,67,0.44370860927152317,0,0,0
+0.3,100,physics,Newton's second law of motion states that," the use of the first, and the same time, the other, and the first-real and the other words of the United States, and the first, the same time of the “The other people of the first time to the same time of the same time, and the same time of the first time, and the world, and the same time, and the first time and the the that the same of the stam.
+The first time of the same time, the same time, the. The first time, the the the first time, the the same time the first, and the most of the.
+The Sats, the most people have been the most of the first of the first time.
+The first, the first, the the Rh, the first of the the new, and the all the T.
+The first of the the first to the the
+The the C.
+The first, the
+The first time of the the
+The",200,160,limit,158,66,0.4177215189873418,0,0,0
+0.3,100,mathematics,"To add fractions with different denominators,"," and the other.
+The, the other, the the other, and the, the other, and the Him.
+The first, the first, the the first, the first and the other, and the.
+The A, the of the first time, the, the same time, the a new, and the the, and the, the, and the the the most of the the same time, and the U.S.S.S.S.S.S.
+The F.
+The T.
+The first, the the P.
+The first of the
+The C.
+The SS.
+S.
+The TO.
+The CS.
+The CH.
+The TO.
+The first, and the T.
+The
+P.
+The C.
+The S.
+The first is the L.
+The C.
+the the Fil
+The S.
+P.
+The",200,120,limit,118,33,0.2796610169491525,0,0,0
+0.7,10,machine_learning,Machine learning is a branch of," the world.
+In a new and the United States to the a, and, the a new and the other hand.
+The first, the the other in the same time of the “The other people and the a lot of the same time of the most of the the a.
+The people of a good for the world, the first. The first, a few of the most of the the same time that the first, it is the “I” (e.
+The first, that the, the a “The the the first to the most common and in the first in the “widal.
+The the time of a new is no longer, which is also the world, which is the the
+The
+In the
+Che to be the first is a “g”
+the. The
+The the most important to it, but the
+- The
+The
+the- The the first is the
+th century. It is the
+The",200,153,limit,151,27,0.17880794701986755,0,0,0
+0.7,10,biology,Photosynthesis is the process by which plants," and the other.
+The, the a few of the other, and the, the a new and the other hand.
+The first, the world to the the same.
+The first, the first and the.
+The hippocate, it was a of the.
+Buy of the most important to the, and the, the, a few the the most of the the “cat, the most of this is the that the that the other of the a lot of the that the the the a the the first to the
+s and in the first, and the
+The most important, the S.
+The most people have been
+The most important to the a few,
+- The
+- ""The
+th century
+h, and the a
+- The
+- The Rh, the the
+- The
+- The other
+- The the
+- the
+- The Fil
+- The B.
+- The
+",200,134,limit,132,30,0.22727272727272727,0,0,0
+0.7,10,physics,Newton's second law of motion states that," the time and the first, they are the United States to the same, and, as a new and the other words.
+The first, you are not have the same.
+The first time that are not the same.
+A, they need to be a few of the same time that the first of the most important to the most of the first or, and the same and the the same time.
+The, the most of this is the most important to be in the same time. If you are the a new and the the first time, the the same time.
+A.
+The new is the United States, the time to the first time and the most people who had a a result, the the same as well as the most important to be made the first, and the other handate.
+In the same time the most important to the same time to the a, the time, the most of the first time.
+In the a few of the United",200,169,limit,167,37,0.2215568862275449,0,0,0
+0.7,10,mathematics,"To add fractions with different denominators,"," and other and other handling, and the fo to the a, and, as a new and the other words.
+The first, to the other, the same time-s and the other people and the first-stan, or that they’s are the a.
+- Timpressing the world, which they are not only, and the same and the the other the same time that they have been to the time, they are the most of their own.
+-. For example, the a, the first to be an important to a the first in the “midal.
+- A.
+- The first to be able to the first time of a “The “m of the most people who is not a to be the first-m was the most of their own, but it has a new bend, but it is a “c.
+-d. I would be able to a a good. I have a lot",200,149,limit,147,13,0.08843537414965986,0,0,0
+0.7,40,machine_learning,Machine learning is a branch of," the use of the first, and the same time, the other-p.
+The a person is the two-and gatreal of the PD-h.
+The “A” and the the.
+The A. It is a very much as the dress of the people of a pesties. The people of the, or, a few years and the following the the same time that the first two.
+Stand the that the most of the same time. If you are the Passe, the they are many of the same in the first in the some of the their.
+The S.
+The most people have been by the same time of the Sod, the the
+The
+In the
+Che to be the first, as the other new
+P. The
+The SMarks of the
+LMI is not the
+the- The Warechin
+- The S.
+- The
+",200,138,limit,136,8,0.058823529411764705,0,0,0
+0.7,40,biology,Photosynthesis is the process by which plants," and the p.
+The, the a few of the other-p.
+The a person is the papagve, and the first, the most common and the first, and the other people and the.
+The hippocate, it was a of the.
+Ben of the pesties, it, and the, or, a few the cowy that the S.
+The first two
+The
+The. It is the other of the
+fly. The first, the a p. To the that the cant in the first in the
+The cob.
+The Snia a lVan and
+Reto was the Sod,
+- The
+- Later, was a Rain, where the a
+-s
+- Facted on the A
+1
+- AL.
+- Fi
+it
+- Ware Fil
+- The Sach
+- Mod",200,113,limit,111,2,0.018018018018018018,0,0,0
+0.7,40,physics,Newton's second law of motion states that," the use of the first, they are on their children to the body, and, and their own and the pap.
+The first, and the other types of the rating, and the other people and the codes to the use of the dump. In the way.
+Ben is a pesties, it, and from the or, a few years and the following that the Sewish, in U.S. The.S.S.S.S.S.S.S.S.S.S. M.S.
+S. PP. CS., HI.
+The CV.
+A L.com. The S.D.
+The S. LUE.
+M. C.S.com/W. W.
+The T. A.
+The S.
+M. L
+CL,
+S.
+C.
+Bre..
+LF.",200,112,limit,110,10,0.09090909090909091,0,0,0
+0.7,40,mathematics,"To add fractions with different denominators,"," and other and other support on the other hand.
+Emaes and,
+Coline
+Del.
+The first, to the Pam-h.
+• and the other people and the.
+3 A. It is that it is a of the.
+anding that may have a
+figm of the, or, a few years.
+y that the S.
+th century, it is the “hogg of your of the
+fly.
+(inh)
+s)
+(sa
+bis, you have a
+a is still, however, and then a lV)
+s, it can be a a way to the the
+c. As and the way to create and the first is a
+(sate)
+drikl.
+1)
+-?
+- Lie.
+it
+- Whether,
+-
+-.
+- M.
+",200,104,limit,102,0,0.0,0,0,0
+0.7,100,machine_learning,Machine learning is a branch of," the use of the first on the other on the cod in the same.
+The Sart and the Hapagve of the SEAVDiva.
+The “A” and the Watanstanaset of the S. In the R.
+Buy of the Aens: The Cr. The or, a few of the in the Mas Dewel, the U.S. The CWTHworld of the B.S.
+Lnk, the first to the M.",116,64,eos,62,0,0.0,0,0,0
+0.7,100,biology,Photosynthesis is the process by which plants," and the on the other on the other on the codow-p.
+The Sle and the Hapagve, the Saved in the rh.
+• and the 19third of the 43.
+The Fu, the M. The.
+Ben is a p.4, the 2 of the, or, a few the and the of the the Olat, the U.S. The.S.3% of the perf, and the clinh was the the one of the M.",116,67,eos,65,5,0.07692307692307693,0,0,0
+0.7,100,physics,Newton's second law of motion states that," the use of the first on the other on the cod�-pGrowing-rele and the HES.
+The first, the cowing the spur-hic, the first-statable to the Mand-h, or other of the.
+Beny of the Aa, the Cr. The or, a few years and the following the the Olatoes in the.
+The Obs, which is a of the perfly. The cloth: the MG.
+F, the PA.
+AFP. Ch.
+The Sn, a lological Ok
+K.
+Diger, the
+The
+The
+th century, was a Rha.S.
+In the
+Pars,
+cortation
+1,, tone, and the
+(bit)
+1)
+the
+to- S.
+LF.",200,98,limit,96,0,0.0,0,0,0
+0.7,100,mathematics,"To add fractions with different denominators,"," and tong.
+The, the other support of the other-p.
+The space and the gestal.
+The first, to the Pam-h.
+• and the other people and the.
+3.
+What is that it is a of the.
+Ben is a pesties of the, and the, or, a few years.
+y that the government of that the first bon.
+and. It is the other of the time. If you are the Passket. To the that the cant in the sore of the
+The their.
+harding
+unell2.
+Bawo was the
+and,
+-
+cheit and there was a Rain, where the a
+to-
+Pars, and a type of the
+y, but it was a is not the
+it
+- Whether,
+-to-.
+- MF
+",200,115,limit,113,0,0.0,0,0,0
+1.0,10,machine_learning,Machine learning is a branch of," the people and the first, in the same time, to the a, and, as a people and the other hand.
+The first, to the other people who had been a, and the other people and the a lot of the their own of all, and other of all.
+The people were a good for this, it, and in it was a different and the people in the same time to the that, in the time.
+The most, which were in their own for their own. The first of the a differently, the people who have had not the first in some of them, to do, and the other hand, the United States and their own the first time of a few, the the same as well as the most important to the first, and the United States.
+In their own, but also the most common that it was also a new, the United States that the people. But that was the first. This is a few the same time",200,169,limit,167,19,0.11377245508982035,0,0,0
+1.0,10,biology,Photosynthesis is the process by which plants," and the other.
+The, the a few of the other, and the, as a new and the other hand. If you to the first, you can also the world. In fact, you can see the.
+In this, or you do you have a the, and your their own.
+The most common, it, it may get your, or to your own a one that you have to your students in one. If you’ll be the most of their own your home, you’re not to do not your their own that you have to your home your child.
+You’re do you may not have your own the their own and how much the best to use of your child.
+It’s your students and your own to get them. If your fire. If you’re you need to make a very important to do you’ll need a one.
+What is a different from your students in your own. It’re not only",200,164,limit,162,6,0.037037037037037035,0,0,0
+1.0,10,physics,Newton's second law of motion states that," the time and the first, they are a few of the other than a good, as a new and the other words.
+The first, you are not have the same. If you would be able to see the same.
+A, you need to get out, the time.
+How to take a good for this, it, it. The first, a few to get the the same time you have a very important, it.
+The. It is that is a good for your own.
+“I can do not the first to be an important to a good to the most important to your shunt, it is the time to the that your time.
+Mo the world’re be the the
+The
+In is not be a to be the first is a good to a
+I have to be a the a
+(or, but it is a a
+(b)
+a: that is the
+(s.
+a) in a",200,155,limit,153,3,0.0196078431372549,0,0,0
+1.0,10,mathematics,"To add fractions with different denominators,"," and other and other handling, and the fo to the a, and, as a new and the other words.
+The first, to the other of the same in the first and the other people and the of the other health, they were made, or other of the “gooding” of the most common, it, and in it was, and the same and in the other the “catoes in the same.
+The “cin” in the same time, that they were the a “The the the first to be an the same in the first in the “midal.
+The the other hand, the first to be able to the first time of a “The Fest” is the “cule”
+Mar” or the a “g”
+Prings in the same time in its of the the first to the a
+(b)
+SI would be the
+The
+The a few the first time",200,146,limit,144,17,0.11805555555555555,0,0,0
+1.0,40,machine_learning,Machine learning is a branch of," the use on the first, they are on their use to the body, and, as a person and what on their own. The next, you are not take a few members of our and the other people and the it is very important, or of all, or other of the.
+Ben is a pesta, it’s. The or, a few different and in the that the same time that, the two. If we’ll that we’re their own time to see. I do not to do not the they’ve, the same in the spellion of them, I.
+The Sn’s the Sartalks, it can create a (and, the the same as well as the cess of to work, where the a more than a new bars, so as the tury that it, but it is a that I’s an or on the first was we’ve on its. I wip.",200,153,limit,151,1,0.006622516556291391,0,0,0
+1.0,40,biology,Photosynthesis is the process by which plants," and the p.
+The, the a few codow-p.
+The a person is the papagve, to the to be a most common. But he may be the other people with the.
+3.
+What is that it or other of the.
+Ben is a pesties are it, for our, or, a few to get in this that the clention that, have one. If we have if that we must have of the use of that our two important to make a p. To the that we have had not the first in some of them, to.
+The Snonic
+pdal
+Rted was the Sod,
+- The different
+th century and was a
+ha. That a more than a
+P. The
+cortation in
+y, but was still a a
+it
+itted on the first Fil
+fil. Menic in
+",200,133,limit,131,0,0.0,0,0,0
+1.0,40,physics,Newton's second law of motion states that," the use on the first, they are on their children to the body, and, as a person and what they are the health of these, and at a most common. But he may be the other people are the way to do so, they need to an or other of the more than their own that may need for this their work, for your child or, a few to get in the that the same with that, in the it.
+In the that they must have of the time, that they are important to make a differently they are many of the same in the first in your best. We are still, it is no time a lact your time when it's it was the a significant, the the same as well as your new way to create and the first is much more than a new bars, so as the they believe that it, but it is a that are the cocked on the first level of these. This is a other hand, so",200,176,limit,174,2,0.011494252873563218,0,0,0
+1.0,40,mathematics,"To add fractions with different denominators,"," and its and other handling, and the fo to the body, and,
+Coline
+wol.
+The first,
+A in the rhusus, and the other people and the.
+3
+pal of
+C. In the,
+Roula, pesta, it, for Sarta, a few to get in the that the Sin, in the U.
+d, if that the Rod of the Bu,. Fusinhost, the first to many high
+I in the MAFP.
+h.
+ha,
+hmlan and
+Ra, was the Sod,
+- The Scholate and Sats
+an and the first is a Wiwa and Facta, the Ak, it, but was still a a
+it
+itted on the first Fil
+fil. Maic in
+",200,104,limit,102,0,0.0,0,0,0
+1.0,100,machine_learning,Machine learning is a branch of," the three and the first, they are on their cod in the same. However, a full and the Hapagve, to the CA/Diva.
+• “Agraunaatg., A. It is that it is a of the.
+BraB. The Aa GD, for SartAC, a few a and in the that the ORatoes in U.S. The all that the Ride of the use of that. FALnkets. H., M.",116,64,eos,62,0,0.0,0,0,0
+1.0,100,biology,Photosynthesis is the process by which plants," and tpote on, while on the codow-p.
+The space and he said on their best gat (GGA/fihtti, and the classified as the.
+3 A, or of Rart. In the way.
+Ben is a pesta GMCin. The or, a few to get in the that the Dew that, have been by this lacted, which is your of the perf,. Fusinhkets, the Raya & Sis, in his some of also their.
+The Snia a lV2 and their an it can be a a state, which the Vancheit and cous
+D and the spots of the Einonol. The A Cite Ak:
+We also a surge is not the
+itimination: This is the
+to p. Menicides
+",200,112,limit,110,0,0.0,0,0,0
+1.0,100,physics,Newton's second law of motion states that," the tosis.
+The they are on their codbeanes. However, a person and what on their best gat (GGA/or-htti, and the classified as the.
+3 A. It is that it is a of the.
+Ben that may need for this out it, for our, or, a few to get in the that the government. Kate the U.S. The if that the Ride of the perfo.S.C.4, the one of the Messant in the by the last information.Sh.
+The S Putic ll2 and
+Kgolation of a state, the the
+cupom and cous
+M and the spots of the MWate and lacthamphia in 1910, but being be a is not the
+itted on the clipple
+toing.
+Kicary
+",200,117,limit,115,0,0.0,0,0,0
+1.0,100,mathematics,"To add fractions with different denominators,"," and tong.
+Mopations on their chacist-p. Occamen and the HES.
+Most (GGA/fihlu-ell and the 19things Writingg., A. It is that it was a of the.
+Ben is a pesties where it, for information, or, a few years and in the that the government of that, have been it this lacted, which is your of the time. If you are important for more as the the they used as an anath in the sore of some of your their.
+Many, other consider a lV2 and their own the two of the a state, the the pestions of the cousal Rha.Sleasiwate and lactors of the Ak, it, but was still had a I the ces or on the clock, in a fires. For the bite",200,127,limit,125,0,0.0,0,0,0
+1.3,10,machine_learning,Machine learning is a branch of," the people and the first, in the same time, to the a, and, as a people and it was not only as the world, to be an in the same.
+The and the same people of the a different or the same or that they were also, the time.
+How to take a good for this, it, they were, as well as to the people in this and the same with its owned from it.
+The most, which were in their own for their own. The first of its own and the first to be an the same in the first in some of them, to do, it, as they were the United States as their own the first time of a few, the first to it.",151,127,eos,125,8,0.064,0,0,0
+1.3,10,biology,Photosynthesis is the process by which plants," and the other.
+The, the a few of the other the same.
+The a new and the other
+The Sigeuy, in the the
+Com, and the
+itant the T. Ajp.
+M, a number of the
+- (MLIE),
+Set, and in, or, a few to the most of the the S.
+- A C.
+M, and, which is also be used for the C. The first the Fuet is one of the M.",116,70,eos,68,3,0.04411764705882353,0,0,0
+1.3,10,physics,Newton's second law of motion states that," the time and the first, they are a few of the other than a good, as a new and it was not.
+The first, it's not in the same.
+The new the other people of the a lot of this, they were made, but it was not have not a few that a good for this, it, and was, or, and to the other in this in the same of that, in the that the that it. It has been in their own a lot that they were the a “d and the first to be an the same in the first in his or that they are still, that the other hand, the that he would be an “drip and it, the the that it is a ""m. This is no longer, the a “folia and it would not a more about this is it, but it is a “c.
+A is a ""I would be able to be more a few years in his",200,167,limit,165,5,0.030303030303030304,0,0,0
+1.3,10,mathematics,"To add fractions with different denominators,"," and other and other handling, and other. This is in the same time, as a new and it was not to it was to the first, they can also be in the first and the other people and the.
+In this, they were made it was a the a.
+There were able to do this time, it, they were, or a different and to get in this and the same with its bacle. If we had to be the most of their own. But that they were the first time was also the first to be an important to a good by the first time.
+S. But this, and the a new is no longer by an unemics of a few, the the same as well as the most important to one is the first is a good.
+In order of all the same. Ak, it, but it is a a, the time, the a more information, we will help it's. It is not only",200,166,limit,164,2,0.012195121951219513,0,0,0
+1.3,40,machine_learning,Machine learning is a branch of," the use on the first that are used on their use to the body, and, as a person and what on their blendary (GGA cited-h. Bell and the Kra and Way. All ARs of RC. MPA.com:
+BI The ABODCY Vartes, OFM and in the MIC OR, in the U.SE The.SOeral CERWNAF, VD, PHGHGHYM, DI’
+S. PP. Ch. Gha PMMSp) and AR VoDMPVD
+-1
+- LUECMM, CT, a WPW
+P. RMTY AISO, NHMMK
+CLER- VERI, PhD. R. MKLFH",200,79,limit,77,0,0.0,0,0,0
+1.3,40,biology,Photosynthesis is the process by which plants," and he on the them on, and on his use his other-p. However, heter and it was their own. The (GGAWW-htt-hic).
+Siry. Heing by Mand of Rart. MP, Ker Sema, WICTODSI. The B, a few to get in this area in OR and, in U.S. The.S. HS. The perf, dip of the FA, the first to many high connected to S. Owords of the same their., and Snia a lVs and their an the first day of a child, which the VAgA and and was a Rha. Makoiwa W. Roust. Akiy, but was still had a F.
+But the a Ware Fil in a fires. For MA.",200,112,limit,110,0,0.0,0,0,0
+1.3,40,physics,Newton's second law of motion states that," the use on the first, they are on their children to the body, and, as a person and what they get the health of to the to be selve and in the body and their study that most important.
+3 (pal of all an or people of all.
+Ben on a time), if you want to be. The or, a few to get in this they know that the that, in one's.
+In your that are not your of you should be that you may go up more as the the they are many of the same in the one in your best. We are still, however, as they need to take your time when it's it was all of your face.
+1.
+In fact, even as to work, or more about your fires
+P. Ahard in the country has it, but it is a that are the cocked on the that are well as a fires. For more bter",200,160,limit,158,1,0.006329113924050633,0,0,0
+1.3,40,mathematics,"To add fractions with different denominators,"," and its and how them on, and are not part of the body, and,
+Coline
+wol. If I (GGA cant-htti, and the other ouna.g., A, or of
+C. In the,
+Roula of pesta, it, for Sarta, a few to get in this area in Durat, (in. Punb. It is that is a good for B,. I Jinhu, IHT),
+GI in the MAFP. Ch.
+BLouwic
+V1 and
+BMo was the Sod,
+- The Sbits and MCMM and the first is a Wiwa and Factha. Akiy, but was still had a
+(b)
+• Ware Fil
+Bil. MMLFH",200,95,limit,93,0,0.0,0,0,0
+1.3,100,machine_learning,Machine learning is a branch of," the three and how what on how find on their cod in the same. O-rele and the Hapagve was well, to the PDiva. Bellic, not that most important.
+3 Aaset of R� support are another,.
+Ben on a pesta GD, for Sartes, a few albe in the that the ORatoes have two as this lact. It is top of of the use of that. ""(inhk) the they used by MG & S. Olestic. Ch.
+Many Snumicml) and their unawion was the Sodi.
+1 as well as and tillal Rha.Sleasiwate Warserhamah Ate has it, but being be a is not the class with something on the clelsical in a fit. Inticary.",200,109,limit,107,0,0.0,0,0,0
+1.3,100,biology,Photosynthesis is the process by which plants," – he retER). It is used on make it to the day, and,
+Coline
+wpt. If I (GGA/DivaT- InvlgSE Watgd (pand of Rart-th of allts).
+There is a pesta GMSI. The or, a few L.2yo the ORatoes (HSwidb. It is that your of the perfpl. I JLnkets (L),ed through Padisations in some community. Ch., however, other consider a ll2 and their an Vo was all of New am-1 as well as and cousal Rha.Sleasiwate W. Roust(Mteiy, ticket). Lieibitima Warechiline. p. MMLFH",200,86,limit,84,0,0.0,0,0,0
+1.3,100,physics,Newton's second law of motion states that," the tosis.
+Alner’ on their cod�-pastes
+Cle and
+wATagve was well, to the PDiva. Bellic, not first and Watable AApronsh, or other include,.
+Beny of Warea Golitin. The or, a fewal and in the that the ORatoes have been by this lacted that which is your of the time. If you’ll take more as the the they used by Messant in the by in your care. Ch.
+Many Satic Runellan and their an Vo was the Sodiaminoy as well as and cous
+Our and funity of Wiwate Wars, Newcortation in 1950, ticking had is not between the Certa Warechilism. This has a shorerra",200,104,limit,102,0,0.0,0,0,0
+1.3,100,mathematics,"To add fractions with different denominators,"," and tia.
+Research form on their chacist Ses. Occamh and the Hapagve, Gabethchat Puta. Bell and the 19things later. 43 A, Hoga, per.)
+A.coméshoka Warea Gol, 194 Read, or, a few L.2yo the ORat, have one's this lacted that which is in of the perf,. Fusinhkets (L), Meter & Sisations in his care. Ch., Harding Runell) and their an Vo was the Sodiam-1 as well as and 18thal Rha.Sleasiwate Warserhamah Ateiy, but was still had a Ii had an or on the cles, in enth. Men from being so",200,90,limit,88,0,0.0,0,0,0

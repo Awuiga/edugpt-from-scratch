@@ -1,0 +1,258 @@
+{
+  "environment": {
+    "platform": "win32",
+    "python": "3.13.2",
+    "gpu": "NVIDIA GeForce RTX 2070",
+    "cuda": "12.6",
+    "packages": {
+      "torch": "2.14.1+cu126",
+      "datasets": "5.2.0",
+      "tokenizers": "0.23.3",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5"
+    }
+  },
+  "model": {
+    "parameters_each_attention_variant": 6905344,
+    "parameters_without_weight_tying": 9002496,
+    "parameters_saved": 2097152,
+    "parameter_reduction_fraction": 0.23295228345561053,
+    "token_ids_shape": [
+      16,
+      256
+    ],
+    "qkv_per_projection_shape": [
+      16,
+      8,
+      256,
+      32
+    ],
+    "output_logits_shape": [
+      16,
+      256,
+      8192
+    ],
+    "attention_input": [
+      16,
+      256,
+      256
+    ],
+    "attention_output": [
+      16,
+      256,
+      256
+    ]
+  },
+  "checks": {
+    "all_seven_sources_parsed": true,
+    "formatting_preserves_tested_behavior": true,
+    "offline_preprocessing_smoke_test": true,
+    "causal_prefix_invariant": true,
+    "saved_tensors_verified_no_dataset_download": true,
+    "weight_tying_shared_parameter_on_cuda": true,
+    "shared_parameter_occurs_once_in_optimizer": true,
+    "checkpoint_shared_storage_and_reloaded_parameter": true,
+    "checkpoint_weights_and_optimizer_finite": true,
+    "sdpa_cuda_autocast_operators": [
+      "aten::_scaled_dot_product_efficient_attention",
+      "aten::scaled_dot_product_attention"
+    ],
+    "equivalence_on_first_real_test_batch": {
+      "fp32_max_abs_diff": 7.62939453125e-05,
+      "fp32_rms_diff": 4.703517788584577e-06,
+      "autocast_fp16_max_abs_diff": 0.125,
+      "autocast_fp16_rms_diff": 0.005918893963098526
+    }
+  },
+  "data": {
+    "dataset": "HuggingFaceFW/fineweb-edu",
+    "configuration": "sample-10BT",
+    "tokenizer_vocab_size": 8192,
+    "splits": {
+      "train": {
+        "tokens": 37394414,
+        "windows": 146071,
+        "eos_markers": 30000
+      },
+      "val": {
+        "tokens": 500000,
+        "windows": 1953,
+        "eos_markers": 344,
+        "evaluated_positions": 499968
+      },
+      "test": {
+        "tokens": 500000,
+        "windows": 1953,
+        "eos_markers": 421,
+        "evaluated_positions": 499968
+      }
+    }
+  },
+  "benchmark": {
+    "fp32_max_abs_logit_difference": 7.62939453125e-05,
+    "forward": {
+      "manual_ms": 14.605917999288067,
+      "sdpa_ms": 6.650349999545142,
+      "sdpa_speedup": 2.1962630538673986
+    },
+    "training_step": {
+      "manual_ms": 46.33468999818433,
+      "sdpa_ms": 26.886760001070797,
+      "sdpa_speedup": 1.7233273922309345
+    },
+    "warmup_iterations": 10,
+    "forward_iterations": 50,
+    "train_iterations": 20
+  },
+  "training": {
+    "attention": "SDPA",
+    "seed": 42,
+    "from_scratch": true,
+    "weight_tying": true,
+    "training_losses_checked": 10000,
+    "nonfinite_train_steps": [],
+    "validation_losses_checked": 123,
+    "nonfinite_validation_batches": [],
+    "steps": 10000,
+    "optimizer_updates": 9998,
+    "amp_skipped_updates": 2,
+    "first_logged_train_loss": 169.3516387939453,
+    "last_logged_train_loss": 5.917431354522705,
+    "validation_loss": 5.972327691862904,
+    "test_loss": 5.914829951948956,
+    "test_perplexity": 370.49129602458856,
+    "wall_seconds_including_validation_and_save": 292.96326689998386,
+    "script_timings_seconds": {
+      "benchmark": 10.397383200004697,
+      "train": 292.96326689998386,
+      "evaluate": 4.418704300012905,
+      "generate": 4.02276639995398
+    }
+  },
+  "generation": {
+    "prompt_count": 4,
+    "run_count": 48,
+    "summary_by_setting": [
+      {
+        "temperature": 0.3,
+        "top_k": 10,
+        "mean_generated_tokens": 200,
+        "ended_at_eos": 0,
+        "repeated_trigram_fraction": 0.4904153354632588,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 0.3,
+        "top_k": 40,
+        "mean_generated_tokens": 200,
+        "ended_at_eos": 0,
+        "repeated_trigram_fraction": 0.3824626865671642,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 0.3,
+        "top_k": 100,
+        "mean_generated_tokens": 200,
+        "ended_at_eos": 0,
+        "repeated_trigram_fraction": 0.3346228239845261,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 0.7,
+        "top_k": 10,
+        "mean_generated_tokens": 200,
+        "ended_at_eos": 0,
+        "repeated_trigram_fraction": 0.17922948073701842,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 0.7,
+        "top_k": 40,
+        "mean_generated_tokens": 200,
+        "ended_at_eos": 0,
+        "repeated_trigram_fraction": 0.04357298474945534,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 0.7,
+        "top_k": 100,
+        "mean_generated_tokens": 158,
+        "ended_at_eos": 2,
+        "repeated_trigram_fraction": 0.01488095238095238,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 1.0,
+        "top_k": 10,
+        "mean_generated_tokens": 200,
+        "ended_at_eos": 0,
+        "repeated_trigram_fraction": 0.07188498402555911,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 1.0,
+        "top_k": 40,
+        "mean_generated_tokens": 200,
+        "ended_at_eos": 0,
+        "repeated_trigram_fraction": 0.005376344086021506,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 1.0,
+        "top_k": 100,
+        "mean_generated_tokens": 179,
+        "ended_at_eos": 1,
+        "repeated_trigram_fraction": 0.0,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 1.3,
+        "top_k": 10,
+        "mean_generated_tokens": 166.75,
+        "ended_at_eos": 2,
+        "repeated_trigram_fraction": 0.034482758620689655,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 1.3,
+        "top_k": 40,
+        "mean_generated_tokens": 200,
+        "ended_at_eos": 0,
+        "repeated_trigram_fraction": 0.00228310502283105,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      },
+      {
+        "temperature": 1.3,
+        "top_k": 100,
+        "mean_generated_tokens": 200,
+        "ended_at_eos": 0,
+        "repeated_trigram_fraction": 0.0,
+        "mean_coherence": 0,
+        "mean_grammar": 0,
+        "mean_topic": 0
+      }
+    ]
+  }
+}
