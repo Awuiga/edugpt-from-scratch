@@ -4,7 +4,6 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-
 class VectorizedMultiHeadAttention(nn.Module):
     def __init__(self, embedding_dim, num_heads):
         super().__init__()
@@ -13,13 +12,19 @@ class VectorizedMultiHeadAttention(nn.Module):
         self.num_heads = num_heads
         self.head_size = embedding_dim // num_heads
         self.query = nn.Linear(
-            embedding_dim, self.head_size * num_heads, bias=False
+            embedding_dim,
+            self.head_size * num_heads,
+            bias = False
         )
         self.key = nn.Linear(
-            embedding_dim, self.head_size * num_heads, bias=False
+            embedding_dim,
+            self.head_size * num_heads,
+            bias = False
         )
         self.value = nn.Linear(
-            embedding_dim, self.head_size * num_heads, bias=False
+            embedding_dim,
+            self.head_size * num_heads,
+            bias = False
         )
         self.projection = nn.Linear(embedding_dim, embedding_dim)
 
@@ -38,16 +43,15 @@ class VectorizedMultiHeadAttention(nn.Module):
         v = v.transpose(2, 1)
 
         scores = (q @ (k.transpose(-1, -2))) / math.sqrt(self.head_size)
-        square_tensor = torch.ones(T, T, device=x.device)
+        square_tensor = torch.ones(T, T, device = x.device)
         mask = torch.tril(square_tensor)
         scores = scores.masked_fill(mask == 0, float('-inf'))
-        weights = F.softmax(scores, dim=-1)
+        weights = F.softmax(scores, dim = -1)
         out = weights @ v
         out = out.transpose(2, 1)
         out = out.reshape(B, T, self.head_size * self.num_heads)
         out = self.projection(out)
         return out
-
 
 class SDPAMultiHeadAttention(nn.Module):
     def __init__(self, embedding_dim, num_heads):
@@ -57,13 +61,19 @@ class SDPAMultiHeadAttention(nn.Module):
         self.num_heads = num_heads
         self.head_size = embedding_dim // num_heads
         self.query = nn.Linear(
-            embedding_dim, self.head_size * num_heads, bias=False
-        )
+            embedding_dim,
+            self.head_size * num_heads,
+            bias = False
+            )
         self.key = nn.Linear(
-            embedding_dim, self.head_size * num_heads, bias=False
+            embedding_dim,
+            self.head_size * num_heads,
+            bias = False
         )
         self.value = nn.Linear(
-            embedding_dim, self.head_size * num_heads, bias=False
+            embedding_dim,
+            self.head_size * num_heads,
+            bias = False
         )
         self.projection = nn.Linear(embedding_dim, embedding_dim)
 
@@ -81,12 +91,11 @@ class SDPAMultiHeadAttention(nn.Module):
         k = k.transpose(2, 1)
         v = v.transpose(2, 1)
 
-        out = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+        out = F.scaled_dot_product_attention(q, k, v, is_causal = True)
         out = out.transpose(1, 2)
         out = out.reshape(B, T, C)
         out = self.projection(out)
         return out
-
 
 class FeedForward(nn.Module):
     def __init__(self, embedding_dim):
@@ -101,16 +110,19 @@ class FeedForward(nn.Module):
         fc2 = self.fc2(fc_gelu)
         return fc2
 
-
 class TransformerBlock(nn.Module):
     def __init__(self, embedding_dim, num_heads, use_sdpa):
         super().__init__()
 
         if use_sdpa:
-            self.attention = SDPAMultiHeadAttention(embedding_dim, num_heads)
+            self.attention = SDPAMultiHeadAttention(
+                embedding_dim,
+                num_heads
+            )
         else:
             self.attention = VectorizedMultiHeadAttention(
-                embedding_dim, num_heads
+                embedding_dim,
+                num_heads
             )
 
         self.ffn = FeedForward(embedding_dim)
@@ -122,7 +134,6 @@ class TransformerBlock(nn.Module):
         x = x + self.ffn(self.ln2(x))
         return x
 
-
 class LanguageModel(nn.Module):
     def __init__(
         self,
@@ -132,7 +143,7 @@ class LanguageModel(nn.Module):
         num_heads,
         num_layers,
         use_sdpa=True,
-        tie_weights=True,
+        tie_weights=True
     ):
         super().__init__()
 
@@ -152,7 +163,7 @@ class LanguageModel(nn.Module):
     def forward(self, input_ids):
         B, T = input_ids.shape
         token_embeddings = self.token_embedding(input_ids)
-        positions = torch.arange(T, device=input_ids.device)
+        positions = torch.arange(T, device = input_ids.device)
         position_embeddings = self.position_embeddings(positions)
         x = token_embeddings + position_embeddings
         for block in self.blocks:

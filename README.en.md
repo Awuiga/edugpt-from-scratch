@@ -4,7 +4,13 @@
 
 A decoder-only Transformer built from scratch in PyTorch to continue English educational text. The project includes byte-level BPE, two causal attention implementations, and Weight Tying between the token embedding and the output projection.
 
-On an **RTX 2070**, the SDPA model with Weight Tying ran **10,000 steps in 292.96 s** and reached **370.49 test perplexity**. Weight Tying reduced the parameter count by **23.30%**.
+## My experiments
+
+I wrote the [seven source files](src/). In [benchmark.py](src/benchmark.py), I compare logits and timings for manual attention and SDPA, check that the embedding and output layers share a weight object, and count parameters with and without weight tying. Sharing the matrix reduced the parameter count by **23.30%**.
+
+## Additional run with Codex
+
+Following my experimental design, Codex ran the benchmark and training on an **RTX 2070**, verified the saved weights and compared 48 generations. The SDPA model with weight tying completed **10,000 steps in 292.96 s** and reached **370.49 test perplexity**. The [report in Russian](reports/report.md) describes the measurements and additional checks.
 
 ## Architecture
 
@@ -57,7 +63,7 @@ The experiment reused the saved token tensors.
 | Gradient norm limit | 1.0 |
 | CUDA precision | FP16 autocast with GradScaler |
 
-## Results
+## Results of the Codex run
 
 | Metric | SDPA with Weight Tying |
 |---|---|
@@ -81,7 +87,7 @@ Training loss was logged every 10 steps. The faint curve shows individual batch 
 
 [Training history CSV](reports/training_history.csv)
 
-### Manual Attention vs. SDPA
+### My manual attention and SDPA benchmark
 
 Both attention paths use identical weights, Weight Tying, and inputs of shape `[16, 256]`. On the RTX 2070, timings average 50 forward calls and 20 training steps per variant after 10 warmup iterations, using FP16 autocast.
 
@@ -96,7 +102,7 @@ The maximum absolute FP32 logit difference was **7.63 × 10⁻⁵**. [Equivalenc
 
 [![Training step latency](reports/training_step.png)](reports/training_step.png)
 
-### Generation
+### Additional generation study
 
 Four fixed educational prompts were tested at temperatures `0.3`, `0.7`, `1.0`, and `1.3` and top-k values `10`, `40`, and `100`. All 48 samples reset seed 42 and use a 200-token cap.
 
@@ -125,7 +131,7 @@ Verified with Python 3.13.2 and PyTorch 2.14.1+cu126 on the RTX 2070. GPU traini
 
 ```powershell
 git clone https://github.com/Awuiga/edugpt-from-scratch.git
-cd edugpt-from-scratch
+Set-Location edugpt-from-scratch
 py -3.13 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
@@ -137,3 +143,5 @@ python src/generate.py
 ```
 
 `data.py` writes the tokenizer and tensors to `data/`. Reuse them if they are available. `train.py` saves `data/checkpoint.pt` and resumes from that file when it exists. For a fresh run, choose a new checkpoint path or preserve the previous checkpoint elsewhere. `config.yaml` contains `use_sdpa`, `tie_weights`, and the sampling settings. Evaluation and generation should use the configuration that matches their checkpoint.
+
+`benchmark.py` uses random inputs and runs without a dataset. Keep `tie_weights: true` for the parameter comparison. Each call to `generate.py` produces one continuation. The results of the separate 48-sample study are in `reports/`.

@@ -33,26 +33,31 @@ tie_weights = config['tie_weights']
 checkpoint_path = Path(config['checkpoint_path'])
 device = 'cuda' if torch.cuda.is_available() else 'cpu'
 
-
 def set_seed(seed):
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
     if torch.cuda.is_available():
         torch.cuda.manual_seed_all(seed)
-
-
 set_seed(seed)
 
-train_ids = torch.load('data/train_ids.pt', weights_only=True)
-val_ids = torch.load('data/val_ids.pt', weights_only=True)
+train_ids = torch.load('data/train_ids.pt', weights_only = True)
+val_ids = torch.load('data/val_ids.pt', weights_only = True)
 
 train_dataset = LanguageModelDataset(train_ids, block_size)
 val_dataset = LanguageModelDataset(val_ids, block_size)
 
-train_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True)
+train_loader = DataLoader(
+    train_dataset,
+    batch_size = batch_size,
+    shuffle = True
+)
 
-val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False)
+val_loader = DataLoader(
+    val_dataset,
+    batch_size = batch_size,
+    shuffle = False
+)
 
 model = LanguageModel(
     vocab_size,
@@ -60,15 +65,14 @@ model = LanguageModel(
     block_size,
     num_heads,
     num_layers,
-    use_sdpa=use_sdpa,
-    tie_weights=tie_weights,
+    use_sdpa= use_sdpa,
+    tie_weights = tie_weights
 ).to(device)
 
 criterion = nn.CrossEntropyLoss()
-optimizer = torch.optim.AdamW(model.parameters(), lr=learning_rate)
+optimizer = torch.optim.AdamW(model.parameters(), lr = learning_rate)
 use_amp = device == 'cuda'
-scaler = torch.amp.GradScaler('cuda', enabled=use_amp)
-
+scaler = torch.amp.GradScaler('cuda', enabled = use_amp)
 
 def get_lr(step):
     if step <= warmup_steps:
@@ -79,16 +83,13 @@ def get_lr(step):
         decay_ratio = (step - warmup_steps) / (lr_decay_steps - warmup_steps)
         coeff = (1 + math.cos(math.pi * decay_ratio)) / 2
         lr = min_learning_rate + coeff * (learning_rate - min_learning_rate)
-    return lr
-
+    return lr 
 
 start_step = 0
 train_history = []
 
 if checkpoint_path.exists():
-    checkpoint = torch.load(
-        checkpoint_path, map_location=device, weights_only=True
-    )
+    checkpoint = torch.load(checkpoint_path, map_location = device, weights_only = True)
 
     train_history = checkpoint.get('train_history', [])
 
@@ -116,18 +117,16 @@ while step < batches:
         optimizer.zero_grad()
 
         with torch.autocast(
-            device_type=device, dtype=torch.float16, enabled=use_amp
+            device_type = device,
+            dtype = torch.float16,
+            enabled = use_amp
         ):
             logits = model(input_ids)
-            loss = criterion(
-                logits.reshape(-1, vocab_size), targets.reshape(-1)
-            )
+            loss = criterion(logits.reshape(-1 , vocab_size), targets.reshape(-1))
         scaler.scale(loss).backward()
         scaler.unscale_(optimizer)
 
-        torch.nn.utils.clip_grad_norm_(
-            model.parameters(), max_norm=max_grad_norm
-        )
+        torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm = max_grad_norm)
 
         scaler.step(optimizer)
         scaler.update()
@@ -148,12 +147,12 @@ with torch.no_grad():
         targets = targets.to(device)
 
         with torch.autocast(
-            device_type=device, dtype=torch.float16, enabled=use_amp
+            device_type = device,
+            dtype = torch.float16,
+            enabled = use_amp
         ):
             logits = model(input_ids)
-            loss = criterion(
-                logits.reshape(-1, vocab_size), targets.reshape(-1)
-            )
+            loss = criterion(logits.reshape(-1, vocab_size), targets.reshape(-1))
             val_loss += loss.item() * targets.numel()
             val_tokens += targets.numel()
     avg_val_loss = val_loss / val_tokens
@@ -166,7 +165,7 @@ checkpoint = {
     'step': step,
     'config': config,
     'avg_val_loss': avg_val_loss,
-    'train_history': train_history,
+    'train_history': train_history
 }
 
 torch.save(checkpoint, checkpoint_path)

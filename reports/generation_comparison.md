@@ -1,5 +1,7 @@
 # Generation study
 
+Codex ran this additional 48-sample comparison using Awuiga’s trained EduGPT model. The author’s [generation script](../src/generate.py) produces one continuation per run.
+
 | Prompt | English input |
 |---|---|
 | Machine_learning | `Machine learning is a branch of` |
@@ -11,7 +13,7 @@ The grid evaluates four fixed prompts for each of the 12 sampling settings. Ever
 
 The repetition metric pools repeated word trigrams across the four continuations at each setting. A trigram counts as repeated after its first occurrence within a continuation. Case is normalized and punctuation is ignored. This metric can be zero for short or incoherent text.
 
-The qualitative scores are a manual review of each full continuation. They are descriptive and use a 0–2 rubric.
+Codex reviewed each full continuation using the descriptive 0–2 rubric below.
 
 | Criterion | 0 | 1 | 2 |
 |---|---|---|---|

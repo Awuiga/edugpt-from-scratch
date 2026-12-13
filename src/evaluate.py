@@ -29,17 +29,23 @@ model = LanguageModel(
     block_size,
     num_heads,
     num_layers,
-    use_sdpa=use_sdpa,
-    tie_weights=tie_weights,
+    use_sdpa= use_sdpa,
+    tie_weights = tie_weights
 ).to(device)
 
 checkpoint = torch.load(
-    config['checkpoint_path'], map_location=device, weights_only=True
+    config['checkpoint_path'],
+    map_location = device,
+    weights_only = True
 )
 
-test_ids = torch.load('data/test_ids.pt', weights_only=True)
+test_ids = torch.load('data/test_ids.pt', weights_only = True)
 test_dataset = LanguageModelDataset(test_ids, block_size)
-test_loader = DataLoader(test_dataset, batch_size=batch_size, shuffle=False)
+test_loader = DataLoader(
+    test_dataset,
+    batch_size = batch_size,
+    shuffle = False
+)
 
 criterion = nn.CrossEntropyLoss()
 test_tokens = 0
@@ -54,12 +60,12 @@ with torch.no_grad():
         targets = targets.to(device)
 
         with torch.autocast(
-            device_type=device, dtype=torch.float16, enabled=use_amp
+            device_type = device,
+            dtype = torch.float16,
+            enabled = use_amp
         ):
             logits = model(input_ids)
-            loss = criterion(
-                logits.reshape(-1, vocab_size), targets.reshape(-1)
-            )
+            loss = criterion(logits.reshape(-1, vocab_size), targets.reshape(-1))
             test_loss += loss.item() * targets.numel()
             test_tokens += targets.numel()
     avg_test_loss = test_loss / test_tokens

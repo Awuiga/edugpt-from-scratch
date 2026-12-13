@@ -28,8 +28,8 @@ model_manual = LanguageModel(
     block_size,
     num_heads,
     num_layers,
-    use_sdpa=False,
-    tie_weights=tie_weights,
+    use_sdpa= False,
+    tie_weights = tie_weights
 ).to(device)
 
 model_sdpa = LanguageModel(
@@ -38,18 +38,16 @@ model_sdpa = LanguageModel(
     block_size,
     num_heads,
     num_layers,
-    use_sdpa=True,
-    tie_weights=tie_weights,
+    use_sdpa= True,
+    tie_weights = tie_weights
 ).to(device)
 
 model_sdpa.load_state_dict(model_manual.state_dict())
 model_manual.eval()
 model_sdpa.eval()
 
-input_ids = torch.randint(
-    0, vocab_size, (batch_size, block_size), device=device
-)
-targets = torch.randint(0, vocab_size, (batch_size, block_size), device=device)
+input_ids = torch.randint(0, vocab_size, (batch_size, block_size), device = device)
+targets = torch.randint(0, vocab_size, (batch_size, block_size), device = device)
 
 with torch.no_grad():
     logits_manual = model_manual(input_ids)
@@ -59,14 +57,15 @@ print('Max difference:', max_diff)
 
 del logits_manual, logits_sdpa
 
-
 def benchmark_forward(model, input_ids, iterations=50):
     model.eval()
 
     with torch.no_grad():
         for _ in range(10):
             with torch.autocast(
-                device_type=device, dtype=torch.float16, enabled=use_amp
+                device_type = device,
+                dtype = torch.float16,
+                enabled = use_amp
             ):
                 model(input_ids)
 
@@ -77,7 +76,9 @@ def benchmark_forward(model, input_ids, iterations=50):
 
         for _ in range(iterations):
             with torch.autocast(
-                device_type=device, dtype=torch.float16, enabled=use_amp
+                device_type = device,
+                dtype = torch.float16,
+                enabled = use_amp
             ):
                 model(input_ids)
 
@@ -88,31 +89,30 @@ def benchmark_forward(model, input_ids, iterations=50):
 
     return (end_time - start_time) / iterations * 1000
 
-
 def benchmark_train(model, input_ids, targets, iterations=20):
     model.train()
     criterion = nn.CrossEntropyLoss()
     optimizer = torch.optim.AdamW(
-        model.parameters(), lr=config['learning_rate']
+        model.parameters(), lr = config['learning_rate']
     )
 
-    scaler = torch.amp.GradScaler('cuda', enabled=use_amp)
+    scaler = torch.amp.GradScaler('cuda', enabled = use_amp)
 
     def train_step():
         optimizer.zero_grad()
 
         with torch.autocast(
-            device_type=device, dtype=torch.float16, enabled=use_amp
+            device_type = device,
+            dtype = torch.float16,
+            enabled = use_amp
         ):
             logits = model(input_ids)
-            loss = criterion(
-                logits.reshape(-1, vocab_size), targets.reshape(-1)
-            )
+            loss = criterion(logits.reshape(-1, vocab_size), targets.reshape(-1))
         scaler.scale(loss).backward()
         scaler.unscale_(optimizer)
 
         torch.nn.utils.clip_grad_norm_(
-            model.parameters(), max_norm=config['max_grad_norm']
+            model.parameters(), max_norm = config['max_grad_norm']
         )
 
         scaler.step(optimizer)
@@ -128,14 +128,13 @@ def benchmark_train(model, input_ids, targets, iterations=20):
 
     for _ in range(iterations):
         train_step()
-
+    
     if device == 'cuda':
-        torch.cuda.synchronize()
+            torch.cuda.synchronize()
 
     end_time = time.perf_counter()
 
     return (end_time - start_time) / iterations * 1000
-
 
 manual_time = benchmark_forward(model_manual, input_ids)
 sdpa_time = benchmark_forward(model_sdpa, input_ids)
@@ -162,15 +161,19 @@ model_untied = LanguageModel(
     block_size,
     num_heads,
     num_layers,
-    use_sdpa=True,
-    tie_weights=False,
+    use_sdpa= True,
+    tie_weights = False
 )
 
 tied_params = sum(
-    p.numel() for p in model_sdpa.parameters() if p.requires_grad
+    p.numel()
+    for p in model_sdpa.parameters()
+    if p.requires_grad
 )
 untied_params = sum(
-    p.numel() for p in model_untied.parameters() if p.requires_grad
+    p.numel()
+    for p in model_untied.parameters()
+    if p.requires_grad
 )
 saved_params = untied_params - tied_params
 reduction = ((untied_params - tied_params) / untied_params) * 100
@@ -182,5 +185,5 @@ print('Reduction:', reduction, '%')
 
 print(
     'Shared weights:',
-    model_sdpa.lm_head.weight is model_sdpa.token_embedding.weight,
+    model_sdpa.lm_head.weight is model_sdpa.token_embedding.weight
 )
